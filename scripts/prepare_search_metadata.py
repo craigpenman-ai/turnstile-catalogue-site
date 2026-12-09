@@ -27,7 +27,7 @@ PAGE_TITLE = re.compile(r"<title>(.*?)</title>", re.I | re.S)
 ITEM_ID = re.compile(r'<div class="card-id">\s*([^<]+?)\s*</div>', re.I)
 DETAIL_TITLE = re.compile(r'<h2 class="detail-title">\s*(.*?)\s*</h2>', re.I | re.S)
 PRICE = re.compile(r'<span class="amt">£\s*([0-9]+(?:\.[0-9]{1,2})?)</span>', re.I)
-BUY_LINK = re.compile(r'mailto:orders@terracearchive\.com\?', re.I)
+BUY_LINK = re.compile(r'mailto:terracearchive@icloud\.com\?', re.I)
 TAGS = re.compile(r"<[^>]+>")
 
 
